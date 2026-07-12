@@ -260,4 +260,40 @@ class OrderCreate extends Entity
     {
         return $this->get('test_mode');
     }
+
+    /**
+     * @param bool $packingEnabled
+     * @return $this
+     */
+    public function setPackingEnabled($packingEnabled)
+    {
+        $this->set('packing_enabled', $packingEnabled);
+        return $this;
+    }
+
+    /**
+     * @return bool|null
+     */
+    public function getPackingEnabled()
+    {
+        return $this->get('packing_enabled');
+    }
+
+    /**
+     * @param integer $slackPercent
+     * @return $this
+     */
+    public function setSlackPercent($slackPercent)
+    {
+        $this->set('slack_percent', $slackPercent);
+        return $this;
+    }
+
+    /**
+     * @return integer|null
+     */
+    public function getSlackPercent()
+    {
+        return $this->get('slack_percent');
+    }
 }
